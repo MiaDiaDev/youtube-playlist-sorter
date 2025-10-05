@@ -11,8 +11,8 @@ from typing import List, Dict
 
 from youtube_client import YouTubeClient
 from claude_classifier import VideoClassifier
-from takeout_processor import TakeoutProcessor
-from csv_processor import CSVProcessor
+from processors.takeout_processor import TakeoutProcessor
+from processors.csv_processor import CSVProcessor
 
 
 def load_environment():

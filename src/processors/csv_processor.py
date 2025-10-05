@@ -114,6 +114,9 @@ class CSVProcessor:
 def main():
     """CLI for testing the CSV processor"""
     import argparse
+    import sys
+    import os
+    sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     from youtube_client import YouTubeClient
 
     parser = argparse.ArgumentParser(description="Process CSV file with YouTube video IDs")

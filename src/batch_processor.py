@@ -12,7 +12,7 @@ from datetime import datetime
 
 from youtube_client import YouTubeClient
 from claude_classifier import VideoClassifier
-from csv_processor import CSVProcessor
+from processors.csv_processor import CSVProcessor
 
 def load_environment():
     """Load environment variables from .env file if it exists"""

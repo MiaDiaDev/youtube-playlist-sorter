@@ -4,6 +4,9 @@ Create a Misc playlist for unclassified videos
 """
 
 import json
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from youtube_client import YouTubeClient
 
 def load_environment():
