@@ -1,0 +1,33 @@
+# Environment and credentials
+.env
+client_secrets.json
+token.pickle
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Batch processing output and temporary files
+batch_output/
+video_analysis.json
+missing_videos.json
+unclassified_videos.json
+
+# User data
+watch_later_videos.csv
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
